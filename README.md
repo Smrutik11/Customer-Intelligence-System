@@ -1,6 +1,6 @@
 # Customer Purchase Funnel, Cohort, Retention & Customer Intelligence System
 
-A customer analytics project analyzing purchasing behavior across the UCI Online Retail II dataset, using Python, PostgreSQL, advanced SQL, and Power BI — with every metric independently validated across all three tools.
+A customer analytics project analyzing purchasing behavior across the UCI Online Retail II dataset, using Python, PostgreSQL, advanced SQL, and Power BI with every metric independently validated across all three tools.
 
 ## Business Problem
 
